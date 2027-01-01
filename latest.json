@@ -1,11 +1,11 @@
 {
-  "version": "0.8.7",
-  "notes": "Compare with another PDF. Better PDF to Word with a Layout choice. Study panel clean-up, OneNote destination per textbook, tidier captured questions.",
-  "pub_date": "2027-01-01T11:42:35.931Z",
+  "version": "0.8.8",
+  "notes": "Smooth zooming. Focus session opens the right FlowState address. Subjects and weeks for tutorials, with a folder per subject. A fix for Study changes that could be lost when switching tabs quickly.",
+  "pub_date": "2027-01-01T12:06:39.067Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNFl5d09uVDRPZEtQY3B3OUJzSEd1UW1DazVudnl3WFA4Qjc1UDN5TnJlM3loREtKSnhMRHBLZi9vSnk2ZUFMTUtOU0l6R2s4UHVpMmUvT0E3YUp6VzI1em0xcGpTUXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAzNzQyCWZpbGU6S2VzdHJlbCBQREZfMC44LjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC43Cm0yQ1ZLZEtOU0ZZVFNDbVZuaUhOcWV6d2wxc21JdjA1Q3o0bjg1bFU2WEVHbmF0YTZQVHhHY1F5SThmbnZualpZU1JCby9IUW9xK1puOWp5T20vOUJRPT0K",
-      "url": "https://raw.githubusercontent.com/Theskootz/Kestrel-Releases/main/KestrelPDF-0.8.7-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNFl5d09uVDRPZEcxbkxOYjhvVXpieVFhNFpZUGF2b0plcVdEQTVMdC9jQi9wOHY5MVYvYnJNbGJrRFlxdWNSSXpRVGFpUGhHNlRGS2NSUUY0Y3REWHRjKzIzUk1INlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA1MTk2CWZpbGU6S2VzdHJlbCBQREZfMC44LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC44Ci9lNzNFaWxWc3M4RVgvZkh0UndGUDNCcy84VWZwUVUwTWpyZytFNHlVN1VzQXZUcVhYVmc4NnBnb2hKdjdTRHBFUks0eUFaNFZRbmJsNzZHdmVxREFnPT0K",
+      "url": "https://raw.githubusercontent.com/Theskootz/Kestrel-Releases/main/KestrelPDF-0.8.8-setup.exe"
     }
   }
 }
