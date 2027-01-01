@@ -1,11 +1,11 @@
 {
-  "version": "0.8.5",
-  "notes": "Study mode fixes: steadier zooming, room to scroll past the cards, and Get my working from OneNote. New: quick definitions, calculator and graph plotter, audio notes.",
-  "pub_date": "2027-01-01T11:08:29.724Z",
+  "version": "0.8.6",
+  "notes": "Open recent and reopen the PDFs from last time. Highlights start at 30% strength. Notes open in a card beside the page. Updates are checked again while Kestrel is open.",
+  "pub_date": "2027-01-01T11:22:08.996Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNFl5d09uVDRPZFB1dGQ3K2NtbGtCZlZCSSszU1VOcVAzeW1pNVMwSXdWSm9mcDU0S2RlTUM1bjR1VlN6b3pDMXJxT3RZNXlucGRtM0xUekpCaEJFR2tiNWUzQllhamdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAxNjkzCWZpbGU6S2VzdHJlbCBQREZfMC44LjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC41CmZkOXlxaDF4cERuVFcvbm8yOWhCaEFxU3Q1Nmx3WWhHODlxSDF1N05RVUczQlVTdy9sS2tuL1gvaStWMFZrT0s0OXVlTGMrSXo1S3g2V3dqaTBSUERBPT0K",
-      "url": "https://raw.githubusercontent.com/Theskootz/Kestrel-Releases/main/KestrelPDF-0.8.5-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNFl5d09uVDRPZEZ5aDYyRjBjTmRKS1psOEppUWN5WU5YOCtEVXFMRmxDTnpwQ2VNNnJwK29CelcrYkI4UGM4S21xbkpzeUJTY1lldnQ0QkNzN2t0eUhJVEFmZ2FrcXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAyNTE1CWZpbGU6S2VzdHJlbCBQREZfMC44LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC42Cm8vQ2lZL250dE1BeVlFeXlMSy9mVUlWYWVLM3N6enQyNDRkbTAxVVVnWGFFVTR2NW5FYUh5Y0lWMXd1UGFsanNnQk9OdytpUXR3VU1FSURBcDlyM0J3PT0K",
+      "url": "https://raw.githubusercontent.com/Theskootz/Kestrel-Releases/main/KestrelPDF-0.8.6-setup.exe"
     }
   }
 }
