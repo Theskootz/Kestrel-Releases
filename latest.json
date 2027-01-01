@@ -1,11 +1,11 @@
 {
-  "version": "0.8.4",
-  "notes": "Pages side by side, sepia and dark page colours for reading, and Finish session for FlowState.",
-  "pub_date": "2027-01-01T11:01:15.361Z",
+  "version": "0.8.5",
+  "notes": "Study mode fixes: steadier zooming, room to scroll past the cards, and Get my working from OneNote. New: quick definitions, calculator and graph plotter, audio notes.",
+  "pub_date": "2027-01-01T11:08:29.724Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNFl5d09uVDRPZEUxaXVhcDRENmg2VUVOUDR4VzJvb1dPWXZXWVRHYmwzUUhFR0lQekZGUDF0OEZpazVaV2d5bmJwMmIwNGdGcTVvR3RvTEJKdmViS3VJM1hNUDVRU3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAxMjYxCWZpbGU6S2VzdHJlbCBQREZfMC44LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC40CmpmdWZoeG0yQityaVdzYlQxTktqVVE2U21jUFIwTTRWUGZEZHhGQkNIUU1teTJyZkt2UVZQVDN2VW5aUjRZMmRJZ0xzRVlTUWFwTUpaWGZqY0Y3SER3PT0K",
-      "url": "https://raw.githubusercontent.com/Theskootz/Kestrel-Releases/main/KestrelPDF-0.8.4-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNFl5d09uVDRPZFB1dGQ3K2NtbGtCZlZCSSszU1VOcVAzeW1pNVMwSXdWSm9mcDU0S2RlTUM1bjR1VlN6b3pDMXJxT3RZNXlucGRtM0xUekpCaEJFR2tiNWUzQllhamdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAxNjkzCWZpbGU6S2VzdHJlbCBQREZfMC44LjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC41CmZkOXlxaDF4cERuVFcvbm8yOWhCaEFxU3Q1Nmx3WWhHODlxSDF1N05RVUczQlVTdy9sS2tuL1gvaStWMFZrT0s0OXVlTGMrSXo1S3g2V3dqaTBSUERBPT0K",
+      "url": "https://raw.githubusercontent.com/Theskootz/Kestrel-Releases/main/KestrelPDF-0.8.5-setup.exe"
     }
   }
 }
