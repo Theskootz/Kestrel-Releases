@@ -1,11 +1,11 @@
 {
-  "version": "0.8.8",
-  "notes": "Smooth zooming. Focus session opens the right FlowState address. Subjects and weeks for tutorials, with a folder per subject. A fix for Study changes that could be lost when switching tabs quickly.",
-  "pub_date": "2027-01-01T12:06:39.067Z",
+  "version": "0.8.9",
+  "notes": "Accessibility check: finds missing title, language, tags, scanned pages and bookmarks, and fixes what it can.",
+  "pub_date": "2027-01-01T12:16:48.542Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNFl5d09uVDRPZEcxbkxOYjhvVXpieVFhNFpZUGF2b0plcVdEQTVMdC9jQi9wOHY5MVYvYnJNbGJrRFlxdWNSSXpRVGFpUGhHNlRGS2NSUUY0Y3REWHRjKzIzUk1INlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA1MTk2CWZpbGU6S2VzdHJlbCBQREZfMC44LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC44Ci9lNzNFaWxWc3M4RVgvZkh0UndGUDNCcy84VWZwUVUwTWpyZytFNHlVN1VzQXZUcVhYVmc4NnBnb2hKdjdTRHBFUks0eUFaNFZRbmJsNzZHdmVxREFnPT0K",
-      "url": "https://raw.githubusercontent.com/Theskootz/Kestrel-Releases/main/KestrelPDF-0.8.8-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNFl5d09uVDRPZEQ5V3E4ZExJT0Y3YVdhZ0FNbDA2TXNCZXVBQXNJbTkxNGxid1pzSFBhdGZqdjNqTEVDQm9CZS9JL0IzNkw1WDBKay90Q0Z3UnlDUzlUa3lNekNjYVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA1ODA2CWZpbGU6S2VzdHJlbCBQREZfMC44LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC45Cjhqc2lucnhMVThveHN0aC9aRllxL2Q1UmVmUzBiNDd4VG1aNzVsZ3hoWSt2UHRqWWJvbDd3ZEJ4VTRLbjVyeUh5dFdmTTdqTDhFNlJFaFg5WHhrYURRPT0K",
+      "url": "https://raw.githubusercontent.com/Theskootz/Kestrel-Releases/main/KestrelPDF-0.8.9-setup.exe"
     }
   }
 }
