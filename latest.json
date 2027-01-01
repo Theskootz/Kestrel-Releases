@@ -1,11 +1,11 @@
 {
-  "version": "0.8.2",
-  "notes": "Flashcards, formula sheets and Send to OneNote in Study mode. Copy a table to Excel, photos of pages to PDF and batch jobs in Convert. Save, Undo and Redo icons now line up.",
-  "pub_date": "2027-01-01T10:42:41.499Z",
+  "version": "0.8.3",
+  "notes": "Printers now appear straight away on the print page. New: Fill in my details for forms (saved encrypted), and a Focus session button for FlowState.",
+  "pub_date": "2027-01-01T10:53:34.595Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNFl5d09uVDRPZERnWW1qdmI5dFhtc2RqZ0RBdWtkcU5Nb2dOSWhMMnZhSWFRN0IwRTl6cTZ5eEhvT29SbHhIT3JoZm1ON2k5eGRSOWwydXRib3R3alU1K0U1enEyNHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAwMTQwCWZpbGU6S2VzdHJlbCBQREZfMC44LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC4yCmNwaEpoWDk3U0xLZUpvL1loYkdsYWgvdEJnRmVtbjhFT0QrK1hIekF0REk3NzZvM2xkNDJ5Z1p4WmJlZ0d3Y1BHRjB6cHM4YnFyZnd3ckZGTk5qTkNRPT0K",
-      "url": "https://raw.githubusercontent.com/Theskootz/Kestrel-Releases/main/KestrelPDF-0.8.2-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNFl5d09uVDRPZENWaUNIRTVHdjJVTURBdmJheElFRWdpNTlURXJUUHRMc0dqTU00MnN1dHVPdVBrSzdiLzhrM3Y3RVc3eEZkeFVmN0h5cTI5NEE3blJybzJpN2FIa0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAwNzk5CWZpbGU6S2VzdHJlbCBQREZfMC44LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOC4zCkgySzIrQWowcGIwdnFWMkl1L0RTWmtIblFjUWF3SUIrd2dFcERsa2RiRnpQYkVqMitkSEVrQWVZTmRaWENLVWdrc0ZOekx3dVlxYU9iZTZKQVByUkF3PT0K",
+      "url": "https://raw.githubusercontent.com/Theskootz/Kestrel-Releases/main/KestrelPDF-0.8.3-setup.exe"
     }
   }
 }
