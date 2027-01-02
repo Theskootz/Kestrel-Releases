@@ -1,11 +1,11 @@
 {
-  "version": "0.9.3",
-  "notes": "New Today screen: add exam and due dates to a subject and see what to study next, with a Focus button. Smoother OneNote: a question opens its tutorial page at the right spot, and your working comes back by itself once OneNote has synced. Not yet tried on Windows or real OneNote.",
-  "pub_date": "2027-01-02T03:44:49.757Z",
+  "version": "0.9.4",
+  "notes": "Contents list: each bookmark now has buttons to move it in or out a level, so a contents list that came wrong inside a PDF can be put right. Entries under it move with it.",
+  "pub_date": "2027-01-02T04:20:03.222Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNFl5d09uVDRPZEE2MkR4aE1mNXZTZGtiN3pCb1lEcXdwTDk3dGRSdGRyQkFSL0RVQno1cXZKM2Vod0VHbHdNNVZROTg5NGJTMzh5aDRzcmhHSFlFRDNER04xTFJOeEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODYxNDg3CWZpbGU6S2VzdHJlbCBQREZfMC45LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS4zClNNYlhHMHR6Z3BreEVHSmdIcUpxekhndTBobHlRTmFub1JQTXdaVGhWeUEyRm9BTGdqc1RrOGlMMVJKRHlBTkpjSSsxNEROZjQ5czZaN1cvMXBPSEN3PT0K",
-      "url": "https://raw.githubusercontent.com/Theskootz/Kestrel-Releases/main/KestrelPDF-0.9.3-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNFl5d09uVDRPZEtXWUtVbzNnRE4ybDg0dmZNdXJwS00rS1dhQzhLNks5dWVETkVtSzNac1dnRm9mdW5LMkJiMjROV1FUUFF4eGowZTEyZjVpNFJ5dTNuVE1VRmdoeEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODYzNjAxCWZpbGU6S2VzdHJlbCBQREZfMC45LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS40CjJKdkZOVXFoQTJEckpZTVI4MkxhVjFaVUF4VWhZeW8xSWpNeFRTeGk0dHZoWjQ2QVIwSWlZTlRXSWEzSmcyYmZPWk8rU3JaZ1N1bXZ4MFNVc3hVakFnPT0K",
+      "url": "https://raw.githubusercontent.com/Theskootz/Kestrel-Releases/main/KestrelPDF-0.9.4-setup.exe"
     }
   }
 }
