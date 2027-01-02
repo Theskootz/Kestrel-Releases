@@ -1,11 +1,11 @@
 {
-  "version": "0.9.4",
-  "notes": "Contents list: each bookmark now has buttons to move it in or out a level, so a contents list that came wrong inside a PDF can be put right. Entries under it move with it.",
-  "pub_date": "2027-01-02T04:20:03.222Z",
+  "version": "0.9.5",
+  "notes": "Connect Kestrel to FlowState: paste a connection code from FlowState's settings and your classes and due dates arrive by themselves. Kestrel only goes online for this once you connect, and you can disconnect at any time. Not yet tried on Windows.",
+  "pub_date": "2027-01-02T04:48:13.103Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNFl5d09uVDRPZEtXWUtVbzNnRE4ybDg0dmZNdXJwS00rS1dhQzhLNks5dWVETkVtSzNac1dnRm9mdW5LMkJiMjROV1FUUFF4eGowZTEyZjVpNFJ5dTNuVE1VRmdoeEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODYzNjAxCWZpbGU6S2VzdHJlbCBQREZfMC45LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS40CjJKdkZOVXFoQTJEckpZTVI4MkxhVjFaVUF4VWhZeW8xSWpNeFRTeGk0dHZoWjQ2QVIwSWlZTlRXSWEzSmcyYmZPWk8rU3JaZ1N1bXZ4MFNVc3hVakFnPT0K",
-      "url": "https://raw.githubusercontent.com/Theskootz/Kestrel-Releases/main/KestrelPDF-0.9.4-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNFl5d09uVDRPZEVFMEIvb0s0aVRKaUdIdlFKN2ErdTJHcXlITTA0azJpWkw2UXdMNWZQOUJ5YWplbk0vZUMrcE8vOUVtY24wUGdmZ2d0blhtVTNSbXBoNldNWDdtNHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODY1MjkwCWZpbGU6S2VzdHJlbCBQREZfMC45LjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS41Cng2enRaUXlhZVBlKzBoRTR0cGRzMHNIbU83eHB4MG55UFFzQnNwNzFtbytocHhMNDR6YnZBS1F6R2p3WDhMT09nQWZSNHZiNVM5VzhGbERRRHhUNENnPT0K",
+      "url": "https://raw.githubusercontent.com/Theskootz/Kestrel-Releases/main/KestrelPDF-0.9.5-setup.exe"
     }
   }
 }
